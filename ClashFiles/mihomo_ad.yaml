@@ -119,9 +119,6 @@ dns:
     - https://dns.alidns.com/dns-query
   #  - 114.114.114.114
   #  - 223.5.5.5
-  proxy-server-nameserver:                                              # 代理节点域名解析服务器，仅用于解析代理节点的域名
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
 
 
 
