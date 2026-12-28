@@ -119,9 +119,6 @@ dns:
     - https://dns.alidns.com/dns-query
   #  - 114.114.114.114
   #  - 223.5.5.5
-  proxy-server-nameserver:                                              # 代理节点域名解析服务器，仅用于解析代理节点的域名
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
 
 
 
@@ -216,7 +213,7 @@ rules:
 # ███████████████████████████ 规则来源 ███████████████████████████
 rule-providers: 
 # ══ 域名规则 ══
-  adblock_domain:        { <<: *Anchor_DN, url: "https://gh-proxy.com/https://github.com/217heidai/adblockfilters/releases/download/rule/adblockmihomo.mrs"}
+  adblock_domain:        { <<: *Anchor_DN, url: "https://gh-proxy.com/https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs"}
   my_proxy_domain:       { <<: *Anchor_DN, url: "https://gh-proxy.com/https://raw.githubusercontent.com/Yux28/DDdd/refs/heads/main/Rules/PersonalUseProxy.mrs"}
   my_direct_domain:      { <<: *Anchor_DN, url: "https://gh-proxy.com/https://raw.githubusercontent.com/Yux28/DDdd/refs/heads/main/Rules/PersonalUseDirect.mrs"}
   private_domain:        { <<: *Anchor_DN, url: "https://gh-proxy.com/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
