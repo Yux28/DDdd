@@ -35,7 +35,7 @@ Anchor_OT: &Anchor_OT '(?i)^(?!.*(DIRECT|直接连接|香港|(?<![a-zA-Z])(hk|hk
 # 将 “订阅链接” 与 “机场名” 替换为所用机场信息； 订阅条数不够可新增，注意开头缩进，不同条数前方 “机场名” 不能重复； 末尾的 “机场名” 作用为每个节点添加机场名称前缀，可自定义。
 proxy-providers:
 #  机场名: {<<: *Anchor_PR, url: '订阅链接', override: {additional-prefix: '[机场名] '}}
-  Kead: {<<: *Anchor_PR, url: 'https://gh-proxy.com/https://raw.githubusercontent.com/Yux28/Kead/refs/heads/main/list.meta.yml'}
+  Kead: {<<: *Anchor_PR, url: 'https://gh-proxy.com/https://raw.githubusercontent.com/Yux28/DDdd/refs/heads/main/Providers/speednodes.yaml'}
 
 
 
@@ -117,10 +117,6 @@ dns:
     - https://dns.alidns.com/dns-query
   #  - 114.114.114.114
   #  - 223.5.5.5
-  proxy-server-nameserver:                                              # 代理节点域名解析服务器，仅用于解析代理节点的域名
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
-
 
 
 # ███████████████████████████ 策略分组 ███████████████████████████
